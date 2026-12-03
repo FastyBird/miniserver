@@ -1,6 +1,6 @@
-FROM composer:2.8 AS composer
+FROM composer:2.11 AS composer
 
-FROM php:8.4-fpm
+FROM php:8.6-fpm
 
 RUN apt-get update
 
